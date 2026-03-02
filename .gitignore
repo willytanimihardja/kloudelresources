@@ -1,0 +1,17 @@
+*.log
+*.user
+bin/
+obj/
+.github/
+.DS_Store
+.config
+code/app/services/
+otel-out/
+code/app/inventory-frontend/appsettings.json
+code/app/inventory-frontend/Slada.Inventory.Frontend.csproj.user
+code/app/inventory-frontend/aes256.key
+code/app/inventory-frontend/inventory-frontend.sln
+*keys/
+*.binlog/
+*.binlog
+
